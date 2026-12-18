@@ -1,6 +1,6 @@
 # SaaS Subscription Billing API
 
-A production-ready Laravel REST API demonstrating full Stripe integration for SaaS subscription management. Built as a portfolio project showcasing clean architecture, proper billing workflows, and comprehensive testing.
+Laravel REST API for SaaS subscriptions on Stripe: plans, checkout, plan changes, invoices and webhooks. I built it as a portfolio project. Business logic lives in services, webhooks are processed in queues, and the code is covered with PHPUnit tests.
 
 ## Tech Stack
 
@@ -41,7 +41,7 @@ git clone <repo-url> && cd saas-billing-api
 make setup
 ```
 
-That's it. The API is running at `http://localhost:8000/api`.
+The API is running at `http://localhost:8000/api`.
 
 `make setup` will: copy `.env.example` to `.env`, start Docker containers, install Composer dependencies, generate app key, run migrations with seeders.
 
